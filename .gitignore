@@ -1,0 +1,17 @@
+# Arquivos temporários do Office/Excel
+~$*.xlsx
+~$*.xls
+
+# Python e ambientes virtuais
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Variáveis de ambiente e chaves de API
+.env
+
+# Configurações locais de editor e sistema
+.vscode/
+Thumbs.db
+desktop.ini
